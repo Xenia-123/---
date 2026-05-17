@@ -1,0 +1,26 @@
+.specialties { position: relative; padding: 100px 0; overflow: hidden; }
+.specialties-bg {
+    position: absolute; inset: 0;
+    background: url('../img/2.png') center/cover no-repeat;
+    filter: blur(10px); transform: scale(5.05); z-index: 0;
+}
+.specialties::after {
+    content: ''; position: absolute; inset: 0;
+    background: rgba(10, 20, 40, 0.8); z-index: 1;
+}
+.specialties .container { position: relative; z-index: 2; }
+
+.cta { padding: 100px 0; background-color: #fff; text-align: center; }
+.cta-line { margin-bottom: 16px; }
+.cta-line-1 { font-size: 24px; font-weight: 500; color: #444; }
+.cta-line-2 { font-size: 32px; font-weight: 700; color: var(--color-accent); margin-bottom: 20px; }
+.cta-line-3 { font-size: 22px; color: #666; margin-bottom: 36px; }
+
+@media (max-width: 768px) {
+    .header-title { font-size: 36px; }
+    .about { padding: 70px 0; }
+    .card { width: 340px; }
+    .carousel-arrow { width: 36px; height: 36px; font-size: 20px; }
+    .carousel-arrow-left { left: -10px; }
+    .carousel-arrow-right { right: -10px; }
+}

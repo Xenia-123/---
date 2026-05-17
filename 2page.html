@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тестирование — Профориентация</title>
+    <link rel="stylesheet" href="css/основа.css">
+    <link rel="stylesheet" href="css/шапка-подвал.css">
+    <link rel="stylesheet" href="css/тест.css">
+    <link rel="stylesheet" href="css/анимации.css">
+</head>
+<body class="test-page">
+
+    <header class="header test-header">
+        <div class="header-bg parallax-layer" data-parallax-speed="0.5"></div>
+        <div class="header-overlay overlay-dark"></div>
+        <div class="header-content fade-in-up">
+            <img src="img/лого.png" alt="Логотип" class="header-logo pulse">
+            <h1 class="header-title">Профориентационное тестирование</h1>
+        </div>
+    </header>
+
+    <main class="test-main">
+        <section id="screenIntro" class="test-screen fade-in-up">
+            <div class="test-card">
+                <h2 class="test-card-title">Тест на профориентацию</h2>
+                <p class="test-stage" id="stageTitle">Этап 1 — Личностный</p>
+                <p class="test-count" id="stageQuestionsCount">10 вопросов</p>
+                <p class="test-instruction">
+                    Вам будут предложены два варианта поведения в различных ситуациях. Выбирайте тот, который вам ближе. Не задумывайтесь слишком долго — правильных и неправильных ответов нет
+                </p>
+                <button class="btn btn-primary btn-bounce" id="btnStart">Приступить</button>
+            </div>
+        </section>
+
+        <section id="screenQuestion" class="test-screen hidden">
+            <div class="test-card question-card">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text">
+                    пройдено <span id="progressDone">0</span> — осталось <span id="progressLeft">0</span>
+                </div>
+                <p class="question-number" id="questionNumber">Вопрос 1</p>
+                <p class="question-text" id="questionText"></p>
+                <div class="options" id="optionsContainer"></div>
+                <div class="question-nav">
+                    <button class="btn btn-secondary" id="btnBack">← Назад</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Красноярский филиал Финуниверситета</p>
+            <p class="footer-contacts">
+                г. Красноярск, ул. Маерчака, 20<br>
+                <a href="https://krasnoyarsk.fa.ru" target="_blank" rel="noopener">krasnoyarsk.fa.ru</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/test.js"></script>
+</body>
+</html>

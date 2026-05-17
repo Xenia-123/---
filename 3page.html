@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Результаты тестирования — Профориентация</title>
+    <link rel="stylesheet" href="css/основа.css">
+    <link rel="stylesheet" href="css/шапка-подвал.css">
+    <link rel="stylesheet" href="css/карточки.css">
+    <link rel="stylesheet" href="css/результаты.css">
+    <link rel="stylesheet" href="css/анимации.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+    <script src="js/results.js" defer></script>
+</head>
+<body class="results-page">
+
+    <div class="hero-wrapper">
+        <div class="hero-bg"></div>
+        <header class="header" id="header">
+            <div class="header-overlay"></div>
+            <div class="header-content" data-parallax-speed="-0.05">
+                <img src="img/лого.png" alt="Логотип" class="header-logo">
+                <h1 class="header-title">Результаты тестирования</h1>
+            </div>
+        </header>
+    </div>
+
+    <main class="results-main">
+        <div class="results-card" id="chartProfileCard">
+            <div class="chart-wrapper">
+                <h2 class="card-heading">Профессиональные склонности</h2>
+                <div class="chart-container"><canvas id="doughnutChart"></canvas></div>
+            </div>
+            <div class="profile-wrapper">
+                <h2 class="card-heading">Личностный профиль</h2>
+                <div class="profile-container" id="personalityProfile"></div>
+            </div>
+        </div>
+        <div class="results-card" id="characterCard">
+            <h2 class="card-heading">Ваш профиль</h2>
+            <p id="characterText"></p>
+        </div>
+        <div class="results-card" id="recommendationCard">
+            <h2 class="card-heading">Рекомендованная специальность</h2>
+            <div id="recommendationContent" class="recommendation-content"></div>
+        </div>
+        <div class="results-card" id="specialtyInfoCard">
+            <h2 class="card-heading">Информация о специальности</h2>
+            <div id="specialtyDetails">
+                <p><strong>Чему научитесь:</strong> <span id="skillsList"></span></p>
+                <p><strong>Где работать:</strong> <span id="jobsList"></span></p>
+                <p><strong>Срок обучения:</strong> <span id="durationText"></span></p>
+                <p><strong>Документ об окончании:</strong> <span id="documentText"></span></p>
+            </div>
+        </div>
+        <div class="results-card" id="alternativesCard">
+            <h2 class="card-heading">Другие специальности</h2>
+            <div id="alternativesList" class="alternatives-grid"></div>
+        </div>
+        <div class="actions">
+            <button class="btn btn-primary btn-bounce" id="saveResultsBtn">Сохранить результаты</button>
+            <a href="2page.html" class="btn btn-primary btn-bounce">Пройти тест заново</a>
+            <a href="1page.html" class="btn btn-primary btn-bounce">На главную</a>
+            <a href="https://krasnoyarsk.fa.ru" class="btn btn-primary btn-bounce" target="_blank">Сайт колледжа</a>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <p class="footer-text">Красноярский филиал Финуниверситета</p>
+            <p class="footer-contacts">
+                г. Красноярск, ул. Маерчака, 20<br>
+                <a href="https://krasnoyarsk.fa.ru" target="_blank" rel="noopener">krasnoyarsk.fa.ru</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

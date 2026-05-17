@@ -1,0 +1,57 @@
+.carousel-wrapper { position: relative; display: flex; align-items: center; }
+.carousel-track { display: flex; gap: 24px; overflow-x: hidden; padding: 10px 4px 60px; }
+
+.card {
+    flex-shrink: 0; width: 450px; height: 380px;
+    border-radius: 16px; position: relative; overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 12px 32px rgba(0,0,0,0.25); }
+.card-photo { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.card-info {
+    position: absolute; bottom: 0; left: 0; width: 100%; padding: 30px 20px 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: #fff; text-align: center; z-index: 2;
+}
+.card-title { font-size: 24px; font-weight: 700; margin-bottom: 6px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+.card-after {
+    font-size: 13px; font-weight: 500; color: var(--color-accent);
+    text-transform: uppercase; letter-spacing: 1px; margin: 0;
+}
+
+.card-overlay {
+    position: absolute; inset: 0; background: rgba(27, 45, 91, 0.85);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: opacity 0.3s; z-index: 3; pointer-events: none;
+}
+.card:hover .card-overlay { opacity: 1; }
+.card-desc { color: #fff; font-size: 16px; text-align: center; padding: 20px; max-width: 90%; }
+
+.carousel-arrow {
+    position: absolute; top: 50%; transform: translateY(-50%); z-index: 20;
+    background: #fff; border: 1px solid #e0e0e0; border-radius: 50%;
+    width: 44px; height: 44px; font-size: 24px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--color-dark);
+}
+.carousel-arrow:hover { background: #f5f5f5; }
+.carousel-arrow-left { left: -22px; }
+.carousel-arrow-right { right: -22px; }
+
+.alternatives-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px; margin-top: 16px;
+}
+.alternative-card {
+    position: relative; overflow: hidden; border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1); cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.alternative-card:hover { transform: translateY(-6px); box-shadow: 0 12px 32px rgba(0,0,0,0.2); }
+.alternative-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+.alternative-card .card-info { padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); }
+.alternative-card .card-title { font-size: 20px; }
+.alternative-card .card-after { font-size: 14px; font-weight: 600; }
+.alternative-card .card-overlay { background: rgba(27, 45, 91, 0.85); }
